@@ -1,0 +1,11 @@
+[project]
+name = "hf-rag-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.2.2",
+    "torch>=2.13.0",
+    "transformers>=5.13.1",
+]
